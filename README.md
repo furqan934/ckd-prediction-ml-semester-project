@@ -61,7 +61,7 @@ The application allows users to:
 ---
 
 ## 📂 Project Structure
-
+```bash
 ckd-prediction-system/
 │
 ├── app/
@@ -88,8 +88,7 @@ ckd-prediction-system/
 ├── requirements.txt # Python dependencies
 ├── README.md # Project documentation
 
-markdown
-Copy code
+```
 
 ---
 
@@ -213,7 +212,9 @@ Copy code
   "pus_cell_clumps": 0,
   "bacteria": 0
 }
-🎓 Use Cases
+
+```
+## 🎓 Use Cases
 Academic / Semester Project
 
 Healthcare ML demonstration
@@ -222,16 +223,16 @@ Portfolio project for ML / AI roles
 
 Clinical decision support prototype
 
-⚠️ Disclaimer
+## ⚠️ Disclaimer
 This project is for educational and research purposes only.
 It must not be used as a replacement for professional medical diagnosis.
 
-🙌 Author
+## 🙌 Author
 Muhammad Furqan
 AI / Machine Learning Enthusiast
 Full Stack Developer
 
-⭐ Support
+## ⭐ Support
 If you like this project:
 
 Give it a ⭐ on GitHub
