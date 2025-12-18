@@ -13,3 +13,10 @@ ckd_env/
 
 # IDE folders
 .vscode/
+
+# Data folders (optional, if large datasets)
+data/processed/
+data/raw/
+
+# Model files
+model/*.pkl
