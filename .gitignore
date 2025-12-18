@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+*.swp
+*.egg-info/
+
+# Virtual Environment
+ckd_env/
+
+# IDE folders
+.vscode/
